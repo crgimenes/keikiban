@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/crgimenes/filo v0.1.5
 	github.com/crgimenes/glaze v0.0.88
-	github.com/crgimenes/migration v1.0.4-0.20261201194611-09b4032778c6
+	github.com/crgimenes/migration v1.0.4-0.20261204182205-5f2336451bea
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/testcontainers/testcontainers-go/modules/postgres v0.43.0
 )
